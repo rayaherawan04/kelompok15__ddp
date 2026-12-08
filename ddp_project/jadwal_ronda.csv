@@ -1,0 +1,5 @@
+id,tanggal,hari,shift,pos_ronda,nama_warga,blok_rumah,status_jadwal,keterangan
+1,2026-12-08,Selasa,Shift 1 (22:00 - 01:00),Pos RT 01,Budi Santoso,A-01,Aktif,
+2,2026-12-08,Selasa,Shift 2 (01:00 - 04:00),Pos RT 01,Ahmad Fauzi,A-02,Aktif,
+3,2026-12-09,Rabu,Shift 1 (22:00 - 01:00),Pos RT 02,Dedi Kurniawan,B-05,Aktif,
+4,2026-12-08,Selasa,Shift 1 (22:00 - 01:00),Pos RT 01,raya,kp utan,Aktif,jaga post

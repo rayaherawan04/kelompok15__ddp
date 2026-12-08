@@ -1,0 +1,4 @@
+id,id_jadwal,tanggal,shift,pos_ronda,nama_warga,blok_rumah,status_hadir,jam_catat,keterangan
+1,1,2026-12-08,Shift 1 (22:00 - 01:00),Pos RT 01,Budi Santoso,A-01,Hadir,22:05:12,Hadir tepat waktu
+2,1,2026-12-08,Shift 1 (22:00 - 01:00),Pos RT 01,Budi Santoso,A-01,Hadir,08:31:02,
+3,1,2026-12-08,Shift 1 (22:00 - 01:00),Pos RT 01,Budi Santoso,A-01,Hadir,08:31:08,
